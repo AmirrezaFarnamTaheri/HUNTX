@@ -7,13 +7,13 @@ requires-python = ">=3.11"
 # NOTE: Telethon depends on `rsa`/`pyaes`. Pin to modern versions to avoid
 # legacy sdists that fetch insecure HTTP build deps during resolution.
 dependencies = [
-  "PyYAML>=6.0",
-  "telethon>=1.45.0,<2",
-  "pydantic>=2.14.1",
+  "PyYAML>=6.0.4",
+  "telethon>=1.46.0,<2",
+  "pydantic>=2.14.4",
   "pyaes>=1.6.1",
   "rsa>=4.9.1",
   "pyasn1>=0.6.5",
-  "cryptography>=50.0.2",
+  "cryptography>=51.0.0",
 ]
 
 [project.optional-dependencies]
